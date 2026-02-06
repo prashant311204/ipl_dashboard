@@ -7,7 +7,7 @@ import plotly.graph_objects as go
 st.set_page_config(page_title="IPL Analytics Dashboard", page_icon="🏏", layout="wide")
 
 # Constants
-FILE_PATH = r'c:\Users\vpuri\Desktop\ipl-dashboard\ipl_ball_by_ball_2008_2022.csv'
+FILE_PATH = 'ipl_ball_by_ball_2008_2022.csv'
 
 @st.cache_data
 def load_data():
